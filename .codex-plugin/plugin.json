@@ -6,7 +6,9 @@
     "shortDescription": "Game art and production tools",
     "longDescription": "Engine-aware game art, animation, UX and production workflows with persistent identity and evidence gates.",
     "category": "Other",
-    "defaultPrompt": null
+    "defaultPrompt": null,
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
   },
   "name": "game-design-studio",
   "version": "0.2.1",
@@ -22,5 +24,6 @@
   ],
   "license": "MIT",
   "skills": "./skills",
-  "repository": "https://github.com/mesutbeysulen/game-design-studio"
+  "repository": "https://github.com/mesutbeysulen/game-design-studio",
+  "homepage": "https://mesutbeysulen.com"
 }

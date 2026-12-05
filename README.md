@@ -1,5 +1,9 @@
 # Game Design Studio
 
+<img src="assets/logo.png" alt="Game Design Studio logo" width="144">
+
+[Website](https://mesutbeysulen.com) · [GitHub](https://github.com/mesutbeysulen/game-design-studio)
+
 **A reusable AI-agent plugin for consistent game art, animation, UI, game feel, and evidence-based quality reviews.**
 
 Game Design Studio helps Codex and Claude Code work on an existing game without losing its visual identity. It also gives new projects a structured design foundation before large-scale asset production begins.

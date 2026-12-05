@@ -10,7 +10,9 @@
         "capabilities": [],
         "developerName": "Mesut Beysulen",
         "displayName": "Game Design Studio",
-        "shortDescription": "Game art and production tools"
+        "shortDescription": "Game art and production tools",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
       }
     }
   },
@@ -23,5 +25,6 @@
   "license": "MIT",
   "name": "game-design-studio",
   "version": "0.2.1",
-  "repository": "https://github.com/mesutbeysulen/game-design-studio"
+  "repository": "https://github.com/mesutbeysulen/game-design-studio",
+  "homepage": "https://mesutbeysulen.com"
 }
