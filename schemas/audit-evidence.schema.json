@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "audit-evidence",
+  "type": "object",
+  "properties": {
+    "build": {
+      "type": "string",
+      "minLength": 1
+    },
+    "device": {
+      "type": "string",
+      "minLength": 1
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "enum": [
+              "art-direction",
+              "character-quality",
+              "animation-quality",
+              "visual-consistency",
+              "ui-ux",
+              "game-feel",
+              "vfx",
+              "audio-feedback",
+              "technical-performance",
+              "production-readiness"
+            ]
+          },
+          "status": {
+            "enum": [
+              "assessed",
+              "unassessed",
+              "not-applicable"
+            ]
+          },
+          "reason": {
+            "type": "string"
+          },
+          "criteria": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "kind": {
+                  "enum": [
+                    "measured",
+                    "subjective"
+                  ]
+                },
+                "rating": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 4
+                },
+                "weight": {
+                  "type": "number",
+                  "minimum": 0.01
+                },
+                "observation": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "evidence": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "path": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "sha256": {
+                        "type": "string",
+                        "pattern": "^[a-f0-9]{64}$"
+                      }
+                    },
+                    "required": [
+                      "path",
+                      "sha256"
+                    ],
+                    "additionalProperties": false
+                  }
+                }
+              },
+              "required": [
+                "name",
+                "kind",
+                "rating",
+                "weight",
+                "observation",
+                "evidence"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "category",
+          "status",
+          "reason",
+          "criteria"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "issue": {
+            "type": "string",
+            "minLength": 1
+          },
+          "impact": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "effort": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "risk": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "release_blocker": {
+            "type": "boolean"
+          },
+          "blocker_reason": {
+            "type": "string"
+          },
+          "severity": {
+            "enum": [
+              "critical",
+              "major",
+              "minor",
+              "cosmetic"
+            ]
+          }
+        },
+        "required": [
+          "issue",
+          "impact",
+          "effort",
+          "risk",
+          "action",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scenario": {
+      "type": "string",
+      "minLength": 1
+    },
+    "protocol_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "is_example": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "build",
+    "device",
+    "categories",
+    "recommendations"
+  ],
+  "additionalProperties": false
+}

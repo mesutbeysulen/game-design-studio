@@ -1,0 +1,39 @@
+game-design-studio 0.1.0
+  Description: Engine-aware game art, animation, UX and production workflows with persistent identity and evidence gates.
+  Source: game-design-studio@inline
+
+Component inventory
+  Skills (20)  asset-pipeline, character-consistency, character-design, combat-design, environment-design, game-animation, game-art-director, game-audio, game-director, game-feel, game-performance, game-polish, game-ui-ux, game-vfx, haptic-design, level-design, multiplayer-animation, skeletal-animation, sprite-generation, visual-qa
+  Agents (0)
+  Hooks (0)
+  MCP servers (0)
+  LSP servers (0)
+
+Projected token cost
+  Always-on:   ~684 tok   added to every session
+
+Per-component (rounded)
+  component              always-on  on-invoke
+  game-polish                  ~30       ~620
+  environment-design           ~40       ~620
+  game-vfx                     ~30       ~610
+  sprite-generation            ~40       ~670
+  level-design                 ~40       ~620
+  multiplayer-animation        ~40       ~640
+  game-performance             ~30       ~610
+  character-design             ~40       ~660
+  combat-design                ~30       ~620
+  game-director                ~30       ~760
+  game-feel                    ~40       ~620
+  haptic-design                ~40       ~630
+  game-art-director            ~30       ~650
+  visual-qa                    ~20       ~650
+  game-animation               ~30       ~630
+  skeletal-animation           ~40       ~650
+  game-ui-ux                   ~30       ~620
+  character-consistency        ~30       ~630
+  game-audio                   ~30       ~610
+  asset-pipeline               ~40       ~640
+
+  On-invoke cost is paid each time a skill or agent fires.
+  Token counts are estimates and may differ from actual usage.

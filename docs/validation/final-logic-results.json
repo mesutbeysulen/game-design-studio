@@ -1,0 +1,26 @@
+[
+  {
+    "fixture": "fighter",
+    "mode": "logic",
+    "passed": true,
+    "exit": 0,
+    "stdout": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\nGDS_FIXTURE_PASS fighter: authoritative HP and two presentation consumers; no network transport tested\n",
+    "stderr": "ERROR: Could not create directory: '<user-home>/Library/Application Support/Godot/app_userdata/GDS fixture- fighter'.\n   at: make_dir_recursive (core/io/dir_access.cpp:179)\nERROR: Error attempting to create data dir: <user-home>/Library/Application Support/Godot/app_userdata/GDS fixture- fighter.\n   at: ensure_user_data_dir (core/os/os.cpp:442)\nERROR: Condition \"ret != noErr\" is true. Returning: \"\"\n   at: get_system_ca_certificates (platform/macos/os_macos.mm:1035)\n"
+  },
+  {
+    "fixture": "puzzle",
+    "mode": "logic",
+    "passed": true,
+    "exit": 0,
+    "stdout": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\nGDS_FIXTURE_PASS puzzle: match resolved once; no mobile-device usability claim\n",
+    "stderr": "ERROR: Could not create directory: '<user-home>/Library/Application Support/Godot/app_userdata/GDS fixture- puzzle'.\n   at: make_dir_recursive (core/io/dir_access.cpp:179)\nERROR: Error attempting to create data dir: <user-home>/Library/Application Support/Godot/app_userdata/GDS fixture- puzzle.\n   at: ensure_user_data_dir (core/os/os.cpp:442)\nERROR: Condition \"ret != noErr\" is true. Returning: \"\"\n   at: get_system_ca_certificates (platform/macos/os_macos.mm:1035)\n"
+  },
+  {
+    "fixture": "arcade",
+    "mode": "logic",
+    "passed": true,
+    "exit": 0,
+    "stdout": "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\n\nGDS_FIXTURE_PASS arcade: fixed-step jump and landing\n",
+    "stderr": "ERROR: Could not create directory: '<user-home>/Library/Application Support/Godot/app_userdata/GDS fixture- arcade'.\n   at: make_dir_recursive (core/io/dir_access.cpp:179)\nERROR: Error attempting to create data dir: <user-home>/Library/Application Support/Godot/app_userdata/GDS fixture- arcade.\n   at: ensure_user_data_dir (core/os/os.cpp:442)\nERROR: Condition \"ret != noErr\" is true. Returning: \"\"\n   at: get_system_ca_certificates (platform/macos/os_macos.mm:1035)\n"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "size": [
+    16,
+    16
+  ],
+  "changed_pixels": 16,
+  "changed_fraction": 0.0625,
+  "mean_absolute_channel_error": 11.328125,
+  "status": "measured-difference",
+  "interpretation": "Pixel difference only; human review determines regressions or quality improvements."
+}

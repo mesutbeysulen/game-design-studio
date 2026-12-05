@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "project",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "enum": [
+        1
+      ]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "engine": {
+      "type": "string",
+      "minLength": 1
+    },
+    "genres": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "audience": {
+      "type": "string",
+      "minLength": 1
+    },
+    "multiplayer": {
+      "enum": [
+        "unknown",
+        "none",
+        "server-authoritative",
+        "peer-to-peer"
+      ]
+    },
+    "identity_status": {
+      "enum": [
+        "unreviewed",
+        "approved"
+      ]
+    },
+    "identity_files": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "source_dir": {
+      "type": "string",
+      "minLength": 1
+    },
+    "runtime_dir": {
+      "type": "string",
+      "minLength": 1
+    },
+    "budgets": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "name",
+    "engine",
+    "genres",
+    "platforms",
+    "audience",
+    "multiplayer",
+    "identity_status",
+    "identity_files",
+    "source_dir",
+    "runtime_dir",
+    "budgets"
+  ],
+  "additionalProperties": false
+}

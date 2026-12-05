@@ -1,0 +1,10 @@
+{
+  "name": "game-design-studio",
+  "version": "0.2.1",
+  "description": "Engine-aware game art, animation, UX and production workflows with persistent identity and evidence gates.",
+  "author": {
+    "name": "Game Design Studio contributors"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/mesutbeysulen/game-design-studio"
+}

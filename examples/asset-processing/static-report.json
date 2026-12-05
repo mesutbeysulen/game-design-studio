@@ -1,0 +1,13 @@
+{
+  "status": "static-pass",
+  "checked": 1,
+  "errors": [],
+  "assets": [
+    {
+      "id": "fixture-atlas",
+      "status": "static-pass",
+      "visual_review": "pending"
+    }
+  ],
+  "runtime_review": "required; static validation does not establish artistic quality"
+}

@@ -1,0 +1,252 @@
+{
+  "project_id": "gds-demo",
+  "build": "Örnek sürüm 2",
+  "device": "Sentetik gösterim · cihaz ölçümü yok",
+  "scenario": "Temsili oyun kalitesi değerlendirmesi",
+  "protocol_id": "demo-rubric-1",
+  "is_example": true,
+  "categories": [
+    {
+      "category": "art-direction",
+      "status": "assessed",
+      "reason": "Yalnızca rapor arayüzünün gösterimi için atanmış örnek puan.",
+      "criteria": [
+        {
+          "name": "Temsili değerlendirme",
+          "kind": "subjective",
+          "rating": 3.4,
+          "weight": 1,
+          "observation": "Bu değer gerçek oyun incelemesinden üretilmemiştir.",
+          "evidence": [
+            {
+              "path": "demo-evidence.txt",
+              "sha256": "9f4e3b7ffa7ed2e51706b3148cb508908b909fdb0e0257a5fe2c20ecad70623b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "character-quality",
+      "status": "assessed",
+      "reason": "Yalnızca rapor arayüzünün gösterimi için atanmış örnek puan.",
+      "criteria": [
+        {
+          "name": "Temsili değerlendirme",
+          "kind": "subjective",
+          "rating": 3.12,
+          "weight": 1,
+          "observation": "Bu değer gerçek oyun incelemesinden üretilmemiştir.",
+          "evidence": [
+            {
+              "path": "demo-evidence.txt",
+              "sha256": "9f4e3b7ffa7ed2e51706b3148cb508908b909fdb0e0257a5fe2c20ecad70623b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "animation-quality",
+      "status": "assessed",
+      "reason": "Yalnızca rapor arayüzünün gösterimi için atanmış örnek puan.",
+      "criteria": [
+        {
+          "name": "Temsili değerlendirme",
+          "kind": "subjective",
+          "rating": 2.08,
+          "weight": 1,
+          "observation": "Bu değer gerçek oyun incelemesinden üretilmemiştir.",
+          "evidence": [
+            {
+              "path": "demo-evidence.txt",
+              "sha256": "9f4e3b7ffa7ed2e51706b3148cb508908b909fdb0e0257a5fe2c20ecad70623b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "visual-consistency",
+      "status": "assessed",
+      "reason": "Yalnızca rapor arayüzünün gösterimi için atanmış örnek puan.",
+      "criteria": [
+        {
+          "name": "Temsili değerlendirme",
+          "kind": "subjective",
+          "rating": 3.28,
+          "weight": 1,
+          "observation": "Bu değer gerçek oyun incelemesinden üretilmemiştir.",
+          "evidence": [
+            {
+              "path": "demo-evidence.txt",
+              "sha256": "9f4e3b7ffa7ed2e51706b3148cb508908b909fdb0e0257a5fe2c20ecad70623b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "ui-ux",
+      "status": "assessed",
+      "reason": "Yalnızca rapor arayüzünün gösterimi için atanmış örnek puan.",
+      "criteria": [
+        {
+          "name": "Temsili değerlendirme",
+          "kind": "subjective",
+          "rating": 3.04,
+          "weight": 1,
+          "observation": "Bu değer gerçek oyun incelemesinden üretilmemiştir.",
+          "evidence": [
+            {
+              "path": "demo-evidence.txt",
+              "sha256": "9f4e3b7ffa7ed2e51706b3148cb508908b909fdb0e0257a5fe2c20ecad70623b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "game-feel",
+      "status": "assessed",
+      "reason": "Yalnızca rapor arayüzünün gösterimi için atanmış örnek puan.",
+      "criteria": [
+        {
+          "name": "Temsili değerlendirme",
+          "kind": "subjective",
+          "rating": 2.32,
+          "weight": 1,
+          "observation": "Bu değer gerçek oyun incelemesinden üretilmemiştir.",
+          "evidence": [
+            {
+              "path": "demo-evidence.txt",
+              "sha256": "9f4e3b7ffa7ed2e51706b3148cb508908b909fdb0e0257a5fe2c20ecad70623b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "vfx",
+      "status": "assessed",
+      "reason": "Yalnızca rapor arayüzünün gösterimi için atanmış örnek puan.",
+      "criteria": [
+        {
+          "name": "Temsili değerlendirme",
+          "kind": "subjective",
+          "rating": 1.8,
+          "weight": 1,
+          "observation": "Bu değer gerçek oyun incelemesinden üretilmemiştir.",
+          "evidence": [
+            {
+              "path": "demo-evidence.txt",
+              "sha256": "9f4e3b7ffa7ed2e51706b3148cb508908b909fdb0e0257a5fe2c20ecad70623b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "audio-feedback",
+      "status": "assessed",
+      "reason": "Yalnızca rapor arayüzünün gösterimi için atanmış örnek puan.",
+      "criteria": [
+        {
+          "name": "Temsili değerlendirme",
+          "kind": "subjective",
+          "rating": 2.48,
+          "weight": 1,
+          "observation": "Bu değer gerçek oyun incelemesinden üretilmemiştir.",
+          "evidence": [
+            {
+              "path": "demo-evidence.txt",
+              "sha256": "9f4e3b7ffa7ed2e51706b3148cb508908b909fdb0e0257a5fe2c20ecad70623b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "technical-performance",
+      "status": "assessed",
+      "reason": "Yalnızca rapor arayüzünün gösterimi için atanmış örnek puan.",
+      "criteria": [
+        {
+          "name": "Temsili değerlendirme",
+          "kind": "subjective",
+          "rating": 3.64,
+          "weight": 1,
+          "observation": "Bu değer gerçek oyun incelemesinden üretilmemiştir.",
+          "evidence": [
+            {
+              "path": "demo-evidence.txt",
+              "sha256": "9f4e3b7ffa7ed2e51706b3148cb508908b909fdb0e0257a5fe2c20ecad70623b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "production-readiness",
+      "status": "assessed",
+      "reason": "Yalnızca rapor arayüzünün gösterimi için atanmış örnek puan.",
+      "criteria": [
+        {
+          "name": "Temsili değerlendirme",
+          "kind": "subjective",
+          "rating": 2.68,
+          "weight": 1,
+          "observation": "Bu değer gerçek oyun incelemesinden üretilmemiştir.",
+          "evidence": [
+            {
+              "path": "demo-evidence.txt",
+              "sha256": "9f4e3b7ffa7ed2e51706b3148cb508908b909fdb0e0257a5fe2c20ecad70623b"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "issue": "Görsel efektlerin okunabilirliğini incele",
+      "impact": 3,
+      "effort": 2,
+      "risk": 2,
+      "action": "İlgili senaryoyu gerçek oyunda çalıştır, kanıt topla ve yalnızca gözlenen sorunları düzelt.",
+      "evidence": "Sentetik öneri; gerçek hata kaydı değildir.",
+      "release_blocker": false,
+      "severity": "minor"
+    },
+    {
+      "issue": "Animasyon geçişlerini iyileştir",
+      "impact": 4,
+      "effort": 2,
+      "risk": 2,
+      "action": "İlgili senaryoyu gerçek oyunda çalıştır, kanıt topla ve yalnızca gözlenen sorunları düzelt.",
+      "evidence": "Sentetik öneri; gerçek hata kaydı değildir.",
+      "release_blocker": false,
+      "severity": "minor"
+    },
+    {
+      "issue": "Oyun hissi ve geri bildirim zamanlamasını değerlendir",
+      "impact": 4,
+      "effort": 3,
+      "risk": 2,
+      "action": "İlgili senaryoyu gerçek oyunda çalıştır, kanıt topla ve yalnızca gözlenen sorunları düzelt.",
+      "evidence": "Sentetik öneri; gerçek hata kaydı değildir.",
+      "release_blocker": false,
+      "severity": "minor"
+    },
+    {
+      "issue": "Ses katmanlarını gözden geçir",
+      "impact": 2,
+      "effort": 2,
+      "risk": 2,
+      "action": "İlgili senaryoyu gerçek oyunda çalıştır, kanıt topla ve yalnızca gözlenen sorunları düzelt.",
+      "evidence": "Sentetik öneri; gerçek hata kaydı değildir.",
+      "release_blocker": false,
+      "severity": "minor"
+    }
+  ]
+}

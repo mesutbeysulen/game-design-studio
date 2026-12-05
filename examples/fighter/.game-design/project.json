@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "name": "fighter",
+  "engine": "godot",
+  "genres": [
+    "platform-fighter"
+  ],
+  "platforms": [
+    "desktop"
+  ],
+  "audience": "test operators",
+  "multiplayer": "server-authoritative",
+  "identity_status": "approved",
+  "identity_files": [
+    "README.md"
+  ],
+  "source_dir": "art/source",
+  "runtime_dir": "art/runtime",
+  "budgets": {}
+}

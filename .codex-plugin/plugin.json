@@ -1,0 +1,26 @@
+{
+  "interface": {
+    "capabilities": [],
+    "developerName": "Mesut Beysulen",
+    "displayName": "Game Design Studio",
+    "shortDescription": "Game art and production tools",
+    "longDescription": "Engine-aware game art, animation, UX and production workflows with persistent identity and evidence gates.",
+    "category": "Other",
+    "defaultPrompt": null
+  },
+  "name": "game-design-studio",
+  "version": "0.2.1",
+  "description": "Engine-aware game art, animation, UX and production workflows with persistent identity and evidence gates.",
+  "author": {
+    "name": "Mesut Beysulen"
+  },
+  "keywords": [
+    "game-design",
+    "animation",
+    "game-art",
+    "quality-assurance"
+  ],
+  "license": "MIT",
+  "skills": "./skills",
+  "repository": "https://github.com/mesutbeysulen/game-design-studio"
+}

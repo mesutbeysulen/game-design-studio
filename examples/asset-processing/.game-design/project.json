@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "name": "asset-processing",
+  "engine": "unknown",
+  "genres": [],
+  "platforms": [],
+  "audience": "unknown",
+  "multiplayer": "unknown",
+  "identity_status": "unreviewed",
+  "identity_files": [],
+  "source_dir": "art/source",
+  "runtime_dir": "art/runtime",
+  "budgets": {}
+}

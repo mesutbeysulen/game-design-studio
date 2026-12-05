@@ -1,0 +1,3 @@
+SENTETİK GÖSTERİM VERİSİ
+Bu dosya yalnızca HTML rapor üretimini ve hash doğrulamasını örnekler.
+Puanlar gerçek oyun ölçümü, görsel değerlendirme veya performans sonucu değildir.

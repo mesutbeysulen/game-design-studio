@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "fixture-atlas",
+      "source": "source/frame0.png",
+      "runtime": "runtime/fixture.png",
+      "sha256": "a05c070314fe9b0996aa8fe4db3fdd279ff6becca7faaf4796c1a2cc8138577f",
+      "size": [
+        40,
+        20
+      ],
+      "pivot": [
+        0.5,
+        1
+      ],
+      "requires_alpha": true,
+      "license": "MIT",
+      "provenance": "Synthetic QA fixture; not production art",
+      "dependencies": []
+    }
+  ]
+}

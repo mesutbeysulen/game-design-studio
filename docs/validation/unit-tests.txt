@@ -1,0 +1,49 @@
+test_arcade_route (test_studio.StudioTests.test_arcade_route) ... ok
+test_atlas_no_overwrite (test_studio.StudioTests.test_atlas_no_overwrite) ... ok
+test_atlas_rejects_misaligned (test_studio.StudioTests.test_atlas_rejects_misaligned) ... ok
+test_atlas_roundtrip (test_studio.StudioTests.test_atlas_roundtrip) ... ok
+test_audit_na_reason (test_studio.StudioTests.test_audit_na_reason) ... ok
+test_audit_score_and_missing (test_studio.StudioTests.test_audit_score_and_missing) ... ok
+test_audit_stale (test_studio.StudioTests.test_audit_stale) ... ok
+test_bad_pivot (test_studio.StudioTests.test_bad_pivot) ... ok
+test_bounded_route (test_studio.StudioTests.test_bounded_route) ... ok
+test_cache_reference_invalidation (test_studio.StudioTests.test_cache_reference_invalidation) ... ok
+test_cache_reservation_and_reuse (test_studio.StudioTests.test_cache_reservation_and_reuse) ... ok
+test_cache_stale (test_studio.StudioTests.test_cache_stale) ... ok
+test_changes (test_studio.StudioTests.test_changes) ... ok
+test_detect_godot (test_studio.StudioTests.test_detect_godot) ... ok
+test_detect_unity (test_studio.StudioTests.test_detect_unity) ... ok
+test_detect_web_and_ignore_deps (test_studio.StudioTests.test_detect_web_and_ignore_deps) ... ok
+test_empty_registry_unassessed (test_studio.StudioTests.test_empty_registry_unassessed) ... ok
+test_fighter_route (test_studio.StudioTests.test_fighter_route) ... ok
+test_fixture_routes (test_studio.StudioTests.test_fixture_routes) ... ok
+test_identity_drift (test_studio.StudioTests.test_identity_drift) ... ok
+test_identity_unapproved (test_studio.StudioTests.test_identity_unapproved) ... ok
+test_init_non_destructive (test_studio.StudioTests.test_init_non_destructive) ... ok
+test_lock_no_overwrite (test_studio.StudioTests.test_lock_no_overwrite) ... ok
+test_missing_dependency (test_studio.StudioTests.test_missing_dependency) ... ok
+test_missing_project (test_studio.StudioTests.test_missing_project) ... ok
+test_no_symlink_traversal (test_studio.StudioTests.test_no_symlink_traversal) ... ok
+test_package (test_studio.StudioTests.test_package) ... ok
+test_path_escape (test_studio.StudioTests.test_path_escape) ... ok
+test_pixel_comparison (test_studio.StudioTests.test_pixel_comparison) ... ok
+test_png_bad_signature (test_studio.StudioTests.test_png_bad_signature) ... ok
+test_png_corrupt (test_studio.StudioTests.test_png_corrupt) ... ok
+test_png_roundtrip (test_studio.StudioTests.test_png_roundtrip) ... ok
+test_preview (test_studio.StudioTests.test_preview) ... ok
+test_puzzle_route (test_studio.StudioTests.test_puzzle_route) ... ok
+test_registry_hash_stale (test_studio.StudioTests.test_registry_hash_stale) ... ok
+test_registry_opaque (test_studio.StudioTests.test_registry_opaque) ... ok
+test_registry_valid (test_studio.StudioTests.test_registry_valid) ... ok
+test_reject_bool_integer (test_studio.StudioTests.test_reject_bool_integer) ... ok
+test_reject_nan (test_studio.StudioTests.test_reject_nan) ... ok
+test_reject_unknown_schema_keyword (test_studio.StudioTests.test_reject_unknown_schema_keyword) ... ok
+test_scan_limit (test_studio.StudioTests.test_scan_limit) ... ok
+test_symlink_escape (test_studio.StudioTests.test_symlink_escape) ... ok
+test_transitive_dependents (test_studio.StudioTests.test_transitive_dependents) ... ok
+test_unknown_task (test_studio.StudioTests.test_unknown_task) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.231s
+
+OK

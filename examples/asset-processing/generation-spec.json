@@ -1,0 +1,18 @@
+{
+  "provider": "unconfigured-example",
+  "model_version": "choose-verified-provider-version",
+  "prompt": "Use the approved character reference; do not submit this example unchanged",
+  "negative_constraints": [
+    "preserve identity"
+  ],
+  "references": [
+    "source/frame0.png"
+  ],
+  "identity_revision": "example-1",
+  "seed": null,
+  "settings": {
+    "width": 16,
+    "height": 16
+  },
+  "tool_version": "0.1.0"
+}

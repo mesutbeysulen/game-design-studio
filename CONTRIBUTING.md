@@ -1,0 +1,3 @@
+# Contributing
+
+Keep changes focused and preserve identities and schemas. Add meaningful regression cases for parsing, path containment, stale evidence, caching and routing. Run `python3 -m unittest discover -s tests -v` and `python3 scripts/check_package.py`. Validate with the current Claude CLI where available. Document engine/version/device for runtime claims. Update CHANGELOG and all manifests together; retain MIT notices and record any new third-party code with its exact license and version. Never add credentials, fabricated benchmark scores or opaque install scripts. Public distribution requires maintainer review; this package does not publish itself.

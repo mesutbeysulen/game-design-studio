@@ -1,0 +1,203 @@
+[
+  {
+    "terms": [
+      "initialize",
+      "init",
+      "audit",
+      "release",
+      "polish"
+    ],
+    "skills": [
+      "game-director",
+      "visual-qa",
+      "game-polish"
+    ],
+    "reason": "Establish evidence and plan before scoped production."
+  },
+  {
+    "terms": [
+      "art direction",
+      "visual identity",
+      "style"
+    ],
+    "skills": [
+      "game-art-director"
+    ],
+    "reason": "Identity decisions require current references."
+  },
+  {
+    "terms": [
+      "character",
+      "turnaround",
+      "weapon",
+      "equipment"
+    ],
+    "skills": [
+      "character-design",
+      "character-consistency"
+    ],
+    "reason": "Create against a canonical character identity."
+  },
+  {
+    "terms": [
+      "sprite",
+      "atlas",
+      "tileset",
+      "icon"
+    ],
+    "skills": [
+      "sprite-generation",
+      "asset-pipeline"
+    ],
+    "reason": "Raster production needs runtime packaging."
+  },
+  {
+    "terms": [
+      "rig",
+      "skeletal",
+      "spine"
+    ],
+    "skills": [
+      "skeletal-animation",
+      "game-animation"
+    ],
+    "reason": "Validate deformation before clip export."
+  },
+  {
+    "terms": [
+      "animation",
+      "animate",
+      "transition"
+    ],
+    "skills": [
+      "game-animation"
+    ],
+    "reason": "Inspect timing, poses and transitions."
+  },
+  {
+    "terms": [
+      "environment",
+      "background",
+      "props"
+    ],
+    "skills": [
+      "environment-design"
+    ],
+    "reason": "Readability and modular world production."
+  },
+  {
+    "terms": [
+      "level",
+      "encounter",
+      "difficulty"
+    ],
+    "skills": [
+      "level-design"
+    ],
+    "reason": "Mechanics and pacing drive layout."
+  },
+  {
+    "terms": [
+      "ui",
+      "hud",
+      "menu",
+      "interface"
+    ],
+    "skills": [
+      "game-ui-ux"
+    ],
+    "reason": "Interaction, layout and accessibility."
+  },
+  {
+    "terms": [
+      "vfx",
+      "particle",
+      "effect"
+    ],
+    "skills": [
+      "game-vfx"
+    ],
+    "reason": "Purposeful feedback and bounded cost."
+  },
+  {
+    "terms": [
+      "feel",
+      "responsive",
+      "hit stop",
+      "camera shake"
+    ],
+    "skills": [
+      "game-feel"
+    ],
+    "reason": "Measure event-to-feedback timing."
+  },
+  {
+    "terms": [
+      "haptic",
+      "vibration"
+    ],
+    "skills": [
+      "haptic-design"
+    ],
+    "reason": "Physical capability and tactile testing required."
+  },
+  {
+    "terms": [
+      "audio",
+      "sound",
+      "music"
+    ],
+    "skills": [
+      "game-audio"
+    ],
+    "reason": "Cue timing, mix and provenance."
+  },
+  {
+    "terms": [
+      "combat",
+      "hitbox",
+      "attack"
+    ],
+    "skills": [
+      "combat-design",
+      "game-animation"
+    ],
+    "reason": "Simulation timing and visual contact must agree."
+  },
+  {
+    "terms": [
+      "validate",
+      "assets",
+      "pipeline"
+    ],
+    "skills": [
+      "asset-pipeline",
+      "visual-qa"
+    ],
+    "reason": "Traceability and evidence checks."
+  },
+  {
+    "terms": [
+      "performance",
+      "optimize",
+      "fps",
+      "memory"
+    ],
+    "skills": [
+      "game-performance"
+    ],
+    "reason": "Profile before optimizing."
+  },
+  {
+    "terms": [
+      "multiplayer",
+      "network",
+      "rollback",
+      "prediction"
+    ],
+    "skills": [
+      "multiplayer-animation"
+    ],
+    "reason": "Authoritative gameplay and visual presentation separation."
+  }
+]

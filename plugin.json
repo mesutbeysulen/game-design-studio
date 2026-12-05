@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Mesut Beysulen"
+  },
+  "description": "Engine-aware game art, animation, UX and production workflows with persistent identity and evidence gates.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "developerName": "Mesut Beysulen",
+        "displayName": "Game Design Studio",
+        "shortDescription": "Game art and production tools"
+      }
+    }
+  },
+  "keywords": [
+    "game-design",
+    "animation",
+    "game-art",
+    "quality-assurance"
+  ],
+  "license": "MIT",
+  "name": "game-design-studio",
+  "version": "0.2.1",
+  "repository": "https://github.com/mesutbeysulen/game-design-studio"
+}
