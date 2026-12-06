@@ -36,3 +36,6 @@ Create a confirmed-hit spark that differs from a blocked-hit effect and despawns
 
 ## Definition of done
 Requested outputs exist and are reusable; identity is preserved; evidence supports each claim; relevant checks pass; remaining blockers are explicit. Update only affected knowledge-base entries. Never load the entire skill library for this task.
+
+## Action arena specialization
+For competitive arena work only, load the relevant reference: [combat-vfx](../../references/arena/combat-vfx.md), [readability](../../references/arena/readability.md). Keep the existing workflow; do not load unrelated arena material.

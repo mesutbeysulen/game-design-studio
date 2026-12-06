@@ -1,0 +1,259 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "arena-combat",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "enum": [
+        1
+      ]
+    },
+    "tick_hz": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 240
+    },
+    "units": {
+      "enum": [
+        "integer-milliunits"
+      ]
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "archetype": {
+            "type": "string",
+            "minLength": 1
+          },
+          "moves": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "id",
+          "archetype",
+          "moves"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "moves": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "startup": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "active": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100000
+          },
+          "recovery": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "damage": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100
+          },
+          "hitstun": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "hitstop": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "knockback_base": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "knockback_growth": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "angle_degrees": {
+            "type": "integer",
+            "minimum": -180,
+            "maximum": 180
+          },
+          "telegraph_tick": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "bot_range": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100000
+          },
+          "hitboxes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000
+                },
+                "end": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100000
+                },
+                "x": {
+                  "type": "integer",
+                  "minimum": -100000,
+                  "maximum": 100000
+                },
+                "y": {
+                  "type": "integer",
+                  "minimum": -100000,
+                  "maximum": 100000
+                },
+                "width": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100000
+                },
+                "height": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100000
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "x",
+                "y",
+                "width",
+                "height"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1
+          },
+          "cancels": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 100000
+                },
+                "end": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 100000
+                },
+                "target": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "condition": {
+                  "enum": [
+                    "hit",
+                    "whiff",
+                    "always"
+                  ]
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "target",
+                "condition"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0
+          }
+        },
+        "required": [
+          "id",
+          "startup",
+          "active",
+          "recovery",
+          "damage",
+          "hitstun",
+          "hitstop",
+          "knockback_base",
+          "knockback_growth",
+          "angle_degrees",
+          "telegraph_tick",
+          "bot_range",
+          "hitboxes",
+          "cancels"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "network": {
+      "type": "object",
+      "properties": {
+        "authority": {
+          "enum": [
+            "server-authoritative",
+            "peer-to-peer"
+          ]
+        },
+        "history_ticks": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 600
+        },
+        "max_rollback_ticks": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 120
+        }
+      },
+      "required": [
+        "authority",
+        "history_ticks",
+        "max_rollback_ticks"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "tick_hz",
+    "units",
+    "characters",
+    "moves",
+    "network"
+  ],
+  "additionalProperties": false
+}

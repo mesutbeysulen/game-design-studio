@@ -2,9 +2,18 @@
 """Package-specific checks; complements, does not replace host validation."""
 from pathlib import Path
 import json
+import os
 import re
 import sys
 ROOT=Path(__file__).resolve().parents[1]
+
+def package_files(root):
+    for directory, dirs, names in os.walk(root, followlinks=False):
+        dirs[:] = [d for d in dirs if d not in {".git", ".godot", "__pycache__", ".venv"}]
+        for name in names:
+            yield Path(directory)/name
+        for name in dirs:
+            if (Path(directory)/name).is_symlink(): yield Path(directory)/name
 
 def check(root=ROOT):
     root=Path(root);errors=[]
@@ -30,8 +39,11 @@ def check(root=ROOT):
         for heading in required:
             if f'## {heading}' not in text:errors.append(f'{p}: missing {heading}')
         if len(text.split())>950:errors.append(f'{p}: exceeds concise-body budget')
-    if len(names)!=20 or len(set(names))!=20:errors.append('Expected 20 unique skills')
-    for p in root.rglob('*'):
+    expected=json.loads((root/'references/skill-catalog.json').read_text())
+    if sorted(names)!=sorted(expected) or len(set(names))!=len(names):errors.append('Skill catalog mismatch')
+    for rule in json.loads((root/'references/routing.json').read_text()):
+        if not set(rule['skills'])<=set(names):errors.append('Routing references unknown skill')
+    for p in package_files(root):
         if '.git' in p.parts or '.godot' in p.parts or '__pycache__' in p.parts:continue
         if p.is_symlink():errors.append(f'Symlink excluded from package: {p}')
         if p.suffix=='.json':

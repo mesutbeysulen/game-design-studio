@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "arena-telemetry",
+  "type": "object",
+  "properties": {
+    "build": {
+      "type": "string",
+      "minLength": 1
+    },
+    "device": {
+      "type": "string",
+      "minLength": 1
+    },
+    "budgets": {
+      "type": "object",
+      "properties": {
+        "sim_ms": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "render_ms": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "input_ms": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "rollback_ticks": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100000
+        },
+        "bandwidth_kbps": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100000
+        }
+      },
+      "required": [
+        "sim_ms",
+        "render_ms",
+        "input_ms",
+        "rollback_ticks",
+        "bandwidth_kbps"
+      ],
+      "additionalProperties": false
+    },
+    "samples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sim_ms": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "render_ms": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "input_ms": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "rollback_ticks": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100000
+          },
+          "bandwidth_kbps": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100000
+          }
+        },
+        "required": [
+          "sim_ms",
+          "render_ms",
+          "input_ms",
+          "rollback_ticks",
+          "bandwidth_kbps"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "build",
+    "device",
+    "budgets",
+    "samples"
+  ],
+  "additionalProperties": false
+}

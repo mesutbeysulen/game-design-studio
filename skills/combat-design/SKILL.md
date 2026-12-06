@@ -36,3 +36,6 @@ A platform fighter heavy attack starts its hitbox on tick 12 regardless of rende
 
 ## Definition of done
 Requested outputs exist and are reusable; identity is preserved; evidence supports each claim; relevant checks pass; remaining blockers are explicit. Update only affected knowledge-base entries. Never load the entire skill library for this task.
+
+## Action arena specialization
+For competitive arena work only, load the relevant reference: [frame-data](../../references/arena/frame-data.md), [collision](../../references/arena/collision.md), [archetypes](../../references/arena/archetypes.md), [readability](../../references/arena/readability.md). Keep the existing workflow; do not load unrelated arena material.

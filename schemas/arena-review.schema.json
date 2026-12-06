@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "arena-review",
+  "type": "object",
+  "properties": {
+    "build": {
+      "type": "string",
+      "minLength": 1
+    },
+    "criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "measured",
+              "visual-judgment"
+            ]
+          },
+          "status": {
+            "enum": [
+              "assessed",
+              "unassessed",
+              "not-applicable"
+            ]
+          },
+          "score": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 100
+          },
+          "critical": {
+            "type": "boolean"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "status",
+          "score",
+          "critical",
+          "evidence",
+          "reason"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "minimum_score": {
+      "type": "number",
+      "minimum": 1,
+      "maximum": 100
+    }
+  },
+  "required": [
+    "build",
+    "criteria",
+    "minimum_score"
+  ],
+  "additionalProperties": false
+}

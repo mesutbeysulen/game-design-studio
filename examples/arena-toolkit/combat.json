@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "tick_hz": 60,
+  "units": "integer-milliunits",
+  "characters": [
+    {
+      "id": "kite",
+      "archetype": "rushdown",
+      "moves": [
+        "jab"
+      ]
+    },
+    {
+      "id": "anchor",
+      "archetype": "bruiser",
+      "moves": [
+        "heavy"
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "id": "jab",
+      "startup": 5,
+      "active": 3,
+      "recovery": 12,
+      "damage": 8,
+      "hitstun": 14,
+      "hitstop": 3,
+      "knockback_base": 30,
+      "knockback_growth": 2,
+      "angle_degrees": 30,
+      "telegraph_tick": 0,
+      "bot_range": 80,
+      "hitboxes": [
+        {
+          "start": 5,
+          "end": 8,
+          "x": 0,
+          "y": 0,
+          "width": 80,
+          "height": 40
+        }
+      ],
+      "cancels": []
+    },
+    {
+      "id": "heavy",
+      "startup": 12,
+      "active": 3,
+      "recovery": 22,
+      "damage": 15,
+      "hitstun": 14,
+      "hitstop": 3,
+      "knockback_base": 30,
+      "knockback_growth": 2,
+      "angle_degrees": 30,
+      "telegraph_tick": 0,
+      "bot_range": 100,
+      "hitboxes": [
+        {
+          "start": 12,
+          "end": 15,
+          "x": 0,
+          "y": 0,
+          "width": 80,
+          "height": 40
+        }
+      ],
+      "cancels": []
+    }
+  ],
+  "network": {
+    "authority": "server-authoritative",
+    "history_ticks": 32,
+    "max_rollback_ticks": 12
+  }
+}

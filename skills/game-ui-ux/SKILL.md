@@ -36,3 +36,6 @@ Repair a puzzle reward modal at narrow portrait and tablet widths, including lon
 
 ## Definition of done
 Requested outputs exist and are reusable; identity is preserved; evidence supports each claim; relevant checks pass; remaining blockers are explicit. Update only affected knowledge-base entries. Never load the entire skill library for this task.
+
+## Action arena specialization
+For competitive arena work only, load the relevant reference: [competitive-hud](../../references/arena/competitive-hud.md), [cosmetics-store](../../references/arena/cosmetics-store.md). Keep the existing workflow; do not load unrelated arena material.

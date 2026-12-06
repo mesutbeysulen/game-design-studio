@@ -17,7 +17,7 @@ import tempfile
 from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = '0.2.1'
+VERSION = '0.3.0'
 PIPELINE_VERSION = '0.1.0'  # Report-only releases must not invalidate generation caches.
 SKIP = {'.git', '.godot', '.game-design', 'node_modules', 'Library', 'Temp', 'obj', 'bin', 'build', 'dist', '.venv', '__pycache__', 'vendor'}
 CATEGORIES = ['art-direction', 'character-quality', 'animation-quality', 'visual-consistency', 'ui-ux', 'game-feel', 'vfx', 'audio-feedback', 'technical-performance', 'production-readiness']
@@ -81,7 +81,7 @@ def schema_check(value, schema, loc='$'):
         if not any(isinstance(value, types[t]) and not (t in ('number','integer') and isinstance(value,bool)) for t in choices):
             raise ValueError(f'{loc}: expected {expected}')
     if isinstance(value,float) and not math.isfinite(value): raise ValueError(f'{loc}: non-finite number')
-    if 'enum' in schema and value not in schema['enum']: raise ValueError(f'{loc}: invalid enum {value!r}')
+    if 'enum' in schema and not any(value == item and isinstance(value, bool) == isinstance(item, bool) for item in schema['enum']): raise ValueError(f'{loc}: invalid enum {value!r}')
     if isinstance(value,dict):
         for k in schema.get('required',[]):
             if k not in value: raise ValueError(f'{loc}: missing {k}')

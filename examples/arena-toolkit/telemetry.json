@@ -1,0 +1,83 @@
+{
+  "build": "synthetic-fixture",
+  "device": "not-a-device",
+  "budgets": {
+    "sim_ms": 4,
+    "render_ms": 16.67,
+    "input_ms": 50,
+    "rollback_ticks": 12,
+    "bandwidth_kbps": 128
+  },
+  "samples": [
+    {
+      "sim_ms": 2.0,
+      "render_ms": 10.0,
+      "input_ms": 25,
+      "rollback_ticks": 6,
+      "bandwidth_kbps": 70
+    },
+    {
+      "sim_ms": 2.1,
+      "render_ms": 10.1,
+      "input_ms": 26,
+      "rollback_ticks": 6,
+      "bandwidth_kbps": 70
+    },
+    {
+      "sim_ms": 2.2,
+      "render_ms": 10.2,
+      "input_ms": 27,
+      "rollback_ticks": 6,
+      "bandwidth_kbps": 70
+    },
+    {
+      "sim_ms": 2.3,
+      "render_ms": 10.3,
+      "input_ms": 28,
+      "rollback_ticks": 6,
+      "bandwidth_kbps": 70
+    },
+    {
+      "sim_ms": 2.4,
+      "render_ms": 10.4,
+      "input_ms": 29,
+      "rollback_ticks": 6,
+      "bandwidth_kbps": 70
+    },
+    {
+      "sim_ms": 2.5,
+      "render_ms": 10.5,
+      "input_ms": 30,
+      "rollback_ticks": 6,
+      "bandwidth_kbps": 70
+    },
+    {
+      "sim_ms": 2.6,
+      "render_ms": 10.6,
+      "input_ms": 31,
+      "rollback_ticks": 6,
+      "bandwidth_kbps": 70
+    },
+    {
+      "sim_ms": 2.7,
+      "render_ms": 10.7,
+      "input_ms": 32,
+      "rollback_ticks": 6,
+      "bandwidth_kbps": 70
+    },
+    {
+      "sim_ms": 2.8,
+      "render_ms": 10.8,
+      "input_ms": 33,
+      "rollback_ticks": 6,
+      "bandwidth_kbps": 70
+    },
+    {
+      "sim_ms": 2.9,
+      "render_ms": 10.9,
+      "input_ms": 34,
+      "rollback_ticks": 6,
+      "bandwidth_kbps": 70
+    }
+  ]
+}

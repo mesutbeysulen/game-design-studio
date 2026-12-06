@@ -8,7 +8,7 @@
 
 Game Design Studio helps Codex and Claude Code work on an existing game without losing its visual identity. It also gives new projects a structured design foundation before large-scale asset production begins.
 
-The plugin provides **20 focused skills**, a **project-local design knowledge base**, and **Python tools for asset checks and quality reports**. It chooses relevant workflows instead of loading every skill for every task.
+The plugin provides **24 focused skills**, a **project-local design knowledge base**, and **Python tools for asset checks and quality reports**. It chooses relevant workflows instead of loading every skill for every task.
 
 **License:** MIT · **Python:** 3.10+ · **Python dependencies:** standard library only
 
@@ -273,3 +273,21 @@ Read the [validation report](docs/validation.md) for the exact tested scope.
 Contributions are welcome. Keep skills concise, preserve backward compatibility where practical, add meaningful tests, and distinguish verified results from assumptions. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 The original plugin code and documentation are released under the [MIT License](LICENSE). External tools, models, services, and generated assets have their own terms. Their inclusion in a research table does not grant rights to use or redistribute them.
+
+
+## Action Arena & Platform Fighter specialization (0.3.0)
+
+Four additional skills extend the existing production disciplines: `platform-fighter`, `multiplayer-netcode`, `competitive-balance`, and `combat-testing`. The director routes specific tasks without loading the entire specialization. Existing combat, animation, art, VFX, HUD, store, audio and performance skills link directly to relevant arena references.
+
+The [arena reference index](references/arena/index.md) covers 19 domains, each with terminology, production standards, implementation patterns, mistakes, examples, automated checks, visual gates and measurable acceptance criteria. Use the [lifecycle workflow](references/arena/workflows.md) for an existing game's audit-to-release process.
+
+```bash
+python3 scripts/gds.py route /path/to/game "audit platform fighter rollback and frame data"
+python3 scripts/arena.py validate examples/arena-toolkit/combat.json
+python3 scripts/arena.py rollback examples/arena-toolkit/combat.json --delay 6
+python3 scripts/arena.py bots examples/arena-toolkit/combat.json --matches 200 --seed 7
+```
+
+Reusable JSON schemas cover combat contracts, replay traces, telemetry and a 19-domain evidence rubric. The CLI reports the first replay divergence, frame boundaries, seeded bot outcomes with uncertainty, and p99 budget violations. Invalid input exits 2; failed checks exit 1.
+
+**Verification boundary:** the supplied bot/rollback simulation is an explicitly synthetic integer 1D duel, not a playable fighter or shipping network implementation. The rollback fixture validates bounded history and confirmed-tick state/event equality under fixed input delay. It does not test network sockets, packet loss or cross-platform game physics. Real audits require the [target-engine adapter](references/arena/engine-integration.md), independent traces, device measurements, human playtests and inspected gameplay captures. Missing evidence blocks release readiness.

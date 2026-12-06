@@ -1,0 +1,177 @@
+{
+  "build": "replace-with-target-build",
+  "criteria": [
+    {
+      "id": "platform-design",
+      "kind": "measured",
+      "status": "unassessed",
+      "score": null,
+      "critical": false,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "frame-data",
+      "kind": "measured",
+      "status": "unassessed",
+      "score": null,
+      "critical": false,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "collision",
+      "kind": "measured",
+      "status": "unassessed",
+      "score": null,
+      "critical": true,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "archetypes",
+      "kind": "measured",
+      "status": "unassessed",
+      "score": null,
+      "critical": false,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "character-art",
+      "kind": "visual-judgment",
+      "status": "unassessed",
+      "score": null,
+      "critical": false,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "readability",
+      "kind": "visual-judgment",
+      "status": "unassessed",
+      "score": null,
+      "critical": false,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "movement",
+      "kind": "measured",
+      "status": "unassessed",
+      "score": null,
+      "critical": false,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "arena-levels",
+      "kind": "measured",
+      "status": "unassessed",
+      "score": null,
+      "critical": false,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "impact",
+      "kind": "visual-judgment",
+      "status": "unassessed",
+      "score": null,
+      "critical": false,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "combat-vfx",
+      "kind": "visual-judgment",
+      "status": "unassessed",
+      "score": null,
+      "critical": false,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "competitive-hud",
+      "kind": "visual-judgment",
+      "status": "unassessed",
+      "score": null,
+      "critical": false,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "cosmetics-store",
+      "kind": "visual-judgment",
+      "status": "unassessed",
+      "score": null,
+      "critical": false,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "authority",
+      "kind": "measured",
+      "status": "unassessed",
+      "score": null,
+      "critical": true,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "determinism",
+      "kind": "measured",
+      "status": "unassessed",
+      "score": null,
+      "critical": true,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "rollback",
+      "kind": "measured",
+      "status": "unassessed",
+      "score": null,
+      "critical": true,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "balance",
+      "kind": "measured",
+      "status": "unassessed",
+      "score": null,
+      "critical": false,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "regression",
+      "kind": "measured",
+      "status": "unassessed",
+      "score": null,
+      "critical": true,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "bots",
+      "kind": "measured",
+      "status": "unassessed",
+      "score": null,
+      "critical": false,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    },
+    {
+      "id": "profiling",
+      "kind": "measured",
+      "status": "unassessed",
+      "score": null,
+      "critical": false,
+      "evidence": [],
+      "reason": "Await target-game evidence and reviewer assessment"
+    }
+  ],
+  "minimum_score": 85
+}

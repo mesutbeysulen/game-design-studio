@@ -11,7 +11,7 @@
     "composerIcon": "./assets/logo.png"
   },
   "name": "game-design-studio",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Engine-aware game art, animation, UX and production workflows with persistent identity and evidence gates.",
   "author": {
     "name": "Mesut Beysulen"

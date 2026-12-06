@@ -1,0 +1,122 @@
+{
+  "label": "Synthetic tooling verification, not target-game certification",
+  "static": {
+    "status": "passed",
+    "errors": [],
+    "moves": 2,
+    "scope": "Static contract validation; readability and target-engine behavior unverified"
+  },
+  "rollback": {
+    "status": "passed",
+    "delay_ticks": 6,
+    "corrections": 59,
+    "authoritative_hash": "2b857c743527b60a7771ffa377492c895c62cae763bba79af210e8b9455a31ad",
+    "client_hash": "2b857c743527b60a7771ffa377492c895c62cae763bba79af210e8b9455a31ad",
+    "confirmed_tick_checks": 80,
+    "divergent_ticks": [],
+    "peak_history_states": 32,
+    "scope": "Synthetic delayed-input rollback fixture, no sockets, no packet loss or production physics"
+  },
+  "bots": {
+    "status": "exploratory",
+    "fixture": true,
+    "seed": 7,
+    "matches": 200,
+    "side_swapped": true,
+    "characters": [
+      "kite",
+      "anchor"
+    ],
+    "wins": [
+      28,
+      163
+    ],
+    "draws": 9,
+    "win_rate_per_all_matches": [
+      0.14,
+      0.815
+    ],
+    "wilson95_win_probability": [
+      [
+        0.09866918625271481,
+        0.19489993800847627
+      ],
+      [
+        0.7554281794988185,
+        0.8626988367726394
+      ]
+    ],
+    "median_ticks": 264,
+    "limitations": [
+      "1D HP duel proxy; not a platform-fighter balance verdict",
+      "First move only; instantaneous damage proxy ignores startup contact, knockback, stun and platforms",
+      "One stochastic policy; replace step and policies with target-game headless adapter before tuning"
+    ]
+  },
+  "telemetry": {
+    "status": "passed",
+    "build": "synthetic-fixture",
+    "device": "not-a-device",
+    "samples": 10,
+    "metrics": {
+      "sim_ms": {
+        "p95": 2.9,
+        "p99": 2.9,
+        "budget": 4,
+        "passed": true
+      },
+      "render_ms": {
+        "p95": 10.9,
+        "p99": 10.9,
+        "budget": 16.67,
+        "passed": true
+      },
+      "input_ms": {
+        "p95": 34,
+        "p99": 34,
+        "budget": 50,
+        "passed": true
+      },
+      "rollback_ticks": {
+        "p95": 6,
+        "p99": 6,
+        "budget": 12,
+        "passed": true
+      },
+      "bandwidth_kbps": {
+        "p95": 70,
+        "p99": 70,
+        "budget": 128,
+        "passed": true
+      }
+    },
+    "method": "nearest rank; project-defined p99 budgets, not industry universal thresholds"
+  },
+  "rubric": {
+    "score": null,
+    "coverage": 0.0,
+    "release_blockers": [
+      "platform-design",
+      "frame-data",
+      "collision",
+      "archetypes",
+      "character-art",
+      "readability",
+      "movement",
+      "arena-levels",
+      "impact",
+      "combat-vfx",
+      "competitive-hud",
+      "cosmetics-store",
+      "authority",
+      "determinism",
+      "rollback",
+      "balance",
+      "regression",
+      "bots",
+      "profiling"
+    ],
+    "release_ready": false,
+    "scope": "Reviewer-entered rubric; evidence existence checked, content and visual truth require inspection"
+  }
+}

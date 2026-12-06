@@ -39,3 +39,6 @@ For a server-authoritative fighter with attack jitter, inspect tick/event code, 
 
 ## Definition of done
 Requested outputs exist and are reusable; identity is preserved; evidence supports each claim; relevant checks pass; remaining blockers are explicit. Update only affected knowledge-base entries. Never load the entire skill library for this task.
+
+## Action arena routing
+For a platform fighter or action arena, retain the project's existing rules and authority. Use `scripts/gds.py route` to choose at most three bodies; defer others. Select platform-fighter for rules/movement/stages, multiplayer-netcode for authority/determinism/rollback, competitive-balance for matchup/bot studies, and combat-testing for regression/replay/telemetry. Existing production skills own art, animation, HUD, store and VFX. Read [arena index](../../references/arena/index.md) only for broad arena requests, then load a single relevant domain reference. Follow [lifecycle workflow](../../references/arena/workflows.md) for full audits or release work. Never classify a multiplayer game as rollback-based from genre alone.

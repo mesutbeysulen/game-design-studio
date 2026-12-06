@@ -36,3 +36,6 @@ Rig a modular RPG character and test two-handed weapon reach and costume swaps b
 
 ## Definition of done
 Requested outputs exist and are reusable; identity is preserved; evidence supports each claim; relevant checks pass; remaining blockers are explicit. Update only affected knowledge-base entries. Never load the entire skill library for this task.
+
+## Action arena specialization
+For competitive arena work only, load the relevant reference: [character-art](../../references/arena/character-art.md). Keep the existing workflow; do not load unrelated arena material.

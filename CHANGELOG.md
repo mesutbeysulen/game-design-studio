@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.0
+
+- Added four arena specialties, 19 domain references and lifecycle/engine integration guidance.
+- Added combat, replay, telemetry and review schemas plus a stdlib validation CLI.
+- Added seeded bot and bounded delayed-input rollback fixtures; clearly scoped synthetic limitations.
+- Extended director routing and existing production skills with lazy arena references.
+- Replaced hardcoded skill counts with a validated catalog; fixed boolean/numeric enum confusion.
+
+
 ## 0.2.1 — 2026-12-06
 
 Clear English installation and usage documentation for the public repository. Added an opt-in, idempotent global-instructions installer with backups, dry-run mode, preservation checks, and regression tests.

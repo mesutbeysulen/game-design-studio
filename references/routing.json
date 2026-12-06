@@ -1,6 +1,91 @@
 [
   {
     "terms": [
+      "platform fighter",
+      "platform-fighter",
+      "action arena",
+      "arena fighter",
+      "recovery system",
+      "movement physics",
+      "platform d\u00f6v\u00fc\u015f",
+      "arena oyunu"
+    ],
+    "skills": [
+      "platform-fighter"
+    ],
+    "reason": "Load only the requested arena specialty; preserve identity and authoritative rules."
+  },
+  {
+    "terms": [
+      "rollback",
+      "netcode",
+      "deterministic",
+      "determinism",
+      "server authority",
+      "server-authoritative",
+      "reconciliation",
+      "desync"
+    ],
+    "skills": [
+      "multiplayer-netcode"
+    ],
+    "reason": "Load only the requested arena specialty; preserve identity and authoritative rules."
+  },
+  {
+    "terms": [
+      "balance",
+      "counterplay",
+      "matchup",
+      "self-play",
+      "bot simulation",
+      "denge"
+    ],
+    "skills": [
+      "competitive-balance"
+    ],
+    "reason": "Load only the requested arena specialty; preserve identity and authoritative rules."
+  },
+  {
+    "terms": [
+      "combat regression",
+      "replay",
+      "telemetry",
+      "frame data",
+      "frame-data",
+      "hitstun",
+      "knockback",
+      "hurtbox"
+    ],
+    "skills": [
+      "combat-testing",
+      "combat-design"
+    ],
+    "reason": "Load only the requested arena specialty; preserve identity and authoritative rules."
+  },
+  {
+    "terms": [
+      "cosmetic",
+      "store",
+      "ma\u011faza"
+    ],
+    "skills": [
+      "game-ui-ux",
+      "character-consistency"
+    ],
+    "reason": "Load only the requested arena specialty; preserve identity and authoritative rules."
+  },
+  {
+    "terms": [
+      "ko effect",
+      "ko vfx"
+    ],
+    "skills": [
+      "game-vfx"
+    ],
+    "reason": "Load only the requested arena specialty; preserve identity and authoritative rules."
+  },
+  {
+    "terms": [
       "initialize",
       "init",
       "audit",
